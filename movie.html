@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arjun Reddy Movie</title>
+
+<style>
+/* Universal Selector */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Type Selectors */
+body{
+    font-family:Arial, sans-serif;
+    background:#111;
+    color:white;
+}
+
+header{
+    background:#b30000;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#222;
+    text-align:center;
+    padding:10px;
+}
+
+section{
+    padding:20px;
+    margin:20px;
+}
+
+h1,h2{
+    margin-bottom:10px;
+}
+
+p{
+    margin-bottom:10px;
+}
+
+ul{
+    padding-left:20px;
+}
+
+/* Class Selector */
+.container{
+    width:90%;
+    margin:auto;
+}
+
+.card{
+    background:#1e1e1e;
+    padding:20px;
+    border:2px solid gray;
+    border-radius:10px;
+}
+
+.btn{
+    display:inline-block;
+    background:red;
+    color:white;
+    padding:10px 15px;
+    text-decoration:none;
+}
+
+/* ID Selector */
+#about{
+    border-left:5px solid red;
+}
+
+#cast{
+    border-left:5px solid green;
+}
+
+#songs{
+    border-left:5px solid blue;
+}
+
+/* Group Selector */
+nav a, .btn{
+    margin:5px;
+}
+
+/* Descendant Selector */
+nav a{
+    color:white;
+    text-decoration:none;
+    padding:8px;
+}
+
+/* Child Selector */
+ul > li{
+    margin:5px 0;
+}
+
+/* Adjacent Sibling Selector */
+h2 + p{
+    color:lightgray;
+}
+
+/* General Sibling Selector */
+h2 ~ ul{
+    margin-top:10px;
+}
+
+/* Attribute Selector */
+a[target]{
+    border:1px solid white;
+}
+
+/* Pseudo Class */
+nav a:hover{
+    background:red;
+}
+
+li:first-child{
+    color:yellow;
+}
+
+li:last-child{
+    color:lightgreen;
+}
+
+/* Pseudo Element */
+h2::before{
+    content:"★ ";
+    color:gold;
+}
+
+/* Box Model */
+.box{
+    margin:15px;
+    padding:15px;
+    border:2px dashed white;
+}
+
+/* Positions */
+.poster{
+    position:relative;
+    height:400px;
+    background:url('https://upload.wikimedia.org/wikipedia/en/4/46/Arjun_Reddy.jpg') center/cover no-repeat;
+}
+
+.tag{
+    position:absolute;
+    top:10px;
+    right:10px;
+    background:gold;
+    color:black;
+    padding:5px 10px;
+}
+
+footer{
+    background:black;
+    text-align:center;
+    padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Arjun Reddy</h1>
+    <p>Romantic Drama Telugu Movie</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#cast">Cast</a>
+    <a href="#songs">Songs</a>
+</nav>
+
+<div class="container">
+
+<section class="poster">
+    <div class="tag">Super Hit</div>
+</section>
+
+<section id="about" class="card">
+    <h2>About Movie</h2>
+    <p>Arjun Reddy is a Telugu romantic drama film directed by Sandeep Reddy Vanga.</p>
+    <a href="https://www.imdb.com" target="_blank" class="btn">More Info</a>
+</section>
+
+<section id="cast" class="card">
+    <h2>Main Cast</h2>
+    <p>Lead actors of the movie.</p>
+    <ul>
+        <li>Vijay Deverakonda</li>
+        <li>Shalini Pandey</li>
+        <li>Rahul Ramakrishna</li>
+    </ul>
+</section>
+
+<section id="songs" class="card">
+    <h2>Popular Songs</h2>
+    <div class="box">
+        Telisiney Na Nuvvey<br>
+        Madhurame<br>
+        Dhooram
+    </div>
+</section>
+
+</div>
+
+<footer>
+    <p>Arjun Reddy Fan Page</p>
+</footer>
+
+</body>
+</html>
